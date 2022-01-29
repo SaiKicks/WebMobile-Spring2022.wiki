@@ -9,17 +9,17 @@ Eeshwara Sai Tota - ettkv@umsystem.edu
 Github link:  https://github.com/SaiKicks/WebMobile-Spring2022/tree/main/web/ICP2
 
 
-ICP 2:
+**ICP 2:**
 
 
 The ICP2 is all about creating a simple web page using HTML and CSS. Basic html tags are implemented.
 
 
-Introduction:
+**Introduction:**
 
 HTML stands for Hyper Text Markup Language. It is used to create basic structure for webpage. CSS stands for Cascading Style Sheets. It is used to style a web page.
 
-Procedure in the ICP:
+**Procedure in the ICP:**
 
 Index.html page created in ICP 2 directory. Which has following tags:
 
@@ -48,5 +48,24 @@ img tag: Image tag is used to display image. If image doesn’t load ‘alt’ a
 iframe tag: Iframe tag is used place video content on web page. The source of the video URL in defined in src attribute.
 
 
-Source code:
+**Source code:**
+
 HTML:
+
+![HTML1](https://github.com/SaiKicks/WebMobile-Spring2022/blob/main/web/ICP2/documentation/HTML1.png)
+
+![HTML2](https://github.com/SaiKicks/WebMobile-Spring2022/blob/main/web/ICP2/documentation/HTML2.png)
+
+CSS:
+
+![CSS](https://github.com/SaiKicks/WebMobile-Spring2022/blob/main/web/ICP2/documentation/CSS.png)
+
+Web page:
+
+![webpage1](https://github.com/SaiKicks/WebMobile-Spring2022/blob/main/web/ICP2/documentation/webpage1.png)
+
+![webpage2](https://github.com/SaiKicks/WebMobile-Spring2022/blob/main/web/ICP2/documentation/webpage2.png)
+
+Video being played:
+
+![Video with play/pause option](https://github.com/SaiKicks/WebMobile-Spring2022/blob/main/web/ICP2/documentation/videoBeingPlayed.png)
