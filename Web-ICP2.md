@@ -1,14 +1,26 @@
 Wiki for Web ICP2!
 
 Sarath Chandra Kolisetty – sk83g@umsystem.edu
+
 Github link: https://github.com/sarath98-lab/spring-2022/tree/main/Web/ICP2
 
 Eeshwara Sai Tota - ettkv@umsystem.edu
+
 Github link:  https://github.com/SaiKicks/WebMobile-Spring2022/tree/main/web/ICP2
-ICP -2:
+
+
+ICP 2:
+
+
 The ICP2 is all about creating a simple web page using HTML and CSS. Basic html tags are implemented.
+
+
 Introduction:
+
+
 HTML stands for Hyper Text Markup Language. It is used to create basic structure for webpage. CSS stands for Cascading Style Sheets. It is used to style a web page.
+
+
 Procedure in the ICP:
 •	Index.html page created in ICP 2 directory. Which has following tags.
 •	There are 6 heading tags from h1 to h6 with reducing font size.
@@ -23,6 +35,7 @@ Procedure in the ICP:
 •	Inline elements: An inline element only takes up as much width as necessary. Unlike block elements it doesn’t act as container for data. Inline elements used in the project are <span>, <b>, <em>, <strong>.
 •	<img>: Image tag is used to display image. If image doesn’t load ‘alt’ attribute is used to describe image in text format.
 •	<iframe>: Iframe tag is used place video content on web page. The source of the video URL in defined in src attribute.
+
 
 Source code:
 HTML:
