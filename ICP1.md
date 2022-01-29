@@ -18,3 +18,5 @@ After fork
 ![After forking](https://github.com/SaiKicks/WebMobile-Spring2022/blob/main/web/ICP1/documentation/afterFork.png)
 
 Issue on github describing pull request
+
+![Issue describing pull request](https://github.com/SaiKicks/WebMobile-Spring2022/blob/main/web/ICP1/documentation/issueCreation.png)
