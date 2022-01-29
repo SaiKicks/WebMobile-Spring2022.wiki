@@ -39,9 +39,9 @@ div tag: Div is used to group the tags and acts as container.
 
 span tag: Span is an inline element. It is used to emphasize a sentence/word of a paragraphs or specific part of a larger content.
 
-Block elements: It acts as container and groups the data. Block tags used in the project are <h1>, <p>, <ul>, <ol>.
+Block elements: It acts as container and groups the data. Block tags used in the project are h1, p, ul, ol.
 
-Inline elements: An inline element only takes up as much width as necessary. Unlike block elements it doesn’t act as container for data. Inline elements used in the project are <span>, <b>, <em>, <strong>.
+Inline elements: An inline element only takes up as much width as necessary. Unlike block elements it doesn’t act as container for data. Inline elements used in the project are span, b, em, strong.
 
 img tag: Image tag is used to display image. If image doesn’t load ‘alt’ attribute is used to describe image in text format.
 
