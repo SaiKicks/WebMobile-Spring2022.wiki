@@ -22,6 +22,8 @@ HTML stands for Hyper Text Markup Language. It is used to create basic structure
 
 
 Procedure in the ICP:
+
+
 •	Index.html page created in ICP 2 directory. Which has following tags.
 •	There are 6 heading tags from h1 to h6 with reducing font size.
 •	<h1>: It is used to write a heading content.
